@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "ranks": {
     "text-to-video": {
       "HeyGen Video 1": 1,
@@ -28,8 +28,8 @@
       "MAI-Image-2.7": 4,
       "GPT Image 2.5 Flare (max)": 5,
       "GPT Image 2 (high)": 6,
-      "Kling Image 4.0": 7,
-      "Nano Banana 2.1": 8
+      "FLUX 3.1 Image (Quality)": 7,
+      "FLUX 3.1 Image (Fast)": 8
     },
     "image-editing": {
       "MAI-Image-2.7": 1,
@@ -39,7 +39,7 @@
       "GPT Image 2.5 Flare (max)": 5,
       "Kling Image 4.0": 6,
       "MAI-Image-2.7-Flash": 7,
-      "Seedream 5.5": 8
+      "FLUX 3.1 Image (Quality)": 8
     },
     "language": {
       "Claude Opus 5.5 (Max, Default Fallback)": 1,

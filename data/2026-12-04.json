@@ -1,0 +1,1792 @@
+{
+  "date_kst": "2026-12-04",
+  "generated_at": "2026-12-04T07:02:53.680948+09:00",
+  "window_start": "2026-12-03T07:00:00+09:00",
+  "window_end": "2026-12-04T07:00:00+09:00",
+  "headlines": [
+    {
+      "title": "Super Simple Anima Workflow!",
+      "url": "https://civitai.com/models/3062444",
+      "source_id": "civitai-models",
+      "source_name": "Civitai (신규 모델·LoRA)",
+      "tier": "T1",
+      "topics": [
+        "video",
+        "tools"
+      ],
+      "published": "2026-12-03T20:33:26.320000+00:00",
+      "summary_raw": "Newly Revised \"Super Simple\" Anima Workflow! Features a Lora Loader, An Up-scaler, Resolution-Selector, CK Attention, Multiple Detailers, (Face, Eyes, Hands, NSFW), Trigger Fetch Node, And Newly Added Camera Control! Small Instructions inside workflow! I tried my best to keep it as BEGINNER FRIENDLY as possible while also Having some moderate Qualities.",
+      "signal": "normal",
+      "ad_filter": "normal",
+      "extra": {
+        "downloads": 212,
+        "rating": 0,
+        "pre_filtered": true
+      },
+      "title_ko": "초보자 맞춤형 Anima 워크플로우 공개",
+      "summary_ko": "초보자도 쉽게 사용할 수 있도록 설계된 신규 Anima 워크플로우가 공개됐다. LoRA 로더, 업스케일러, 카메라 컨트롤 등 다양한 기능을 갖췄다.",
+      "bullets": [
+        "LoRA 로더 및 업스케일러 탑재",
+        "얼굴·손 등 다중 디테일러 지원",
+        "카메라 컨트롤 기능 새롭게 추가"
+      ],
+      "category": "workflow",
+      "score": 1.6954,
+      "cluster_id": 24,
+      "related": [],
+      "drop_reason": "",
+      "published_kst": "2026-12-04T05:33:26.320000+09:00",
+      "uid": "1ea7226972f5",
+      "domain": "civitai.com"
+    },
+    {
+      "title": "The Twins from Atomic Heart [IllustriousXL]",
+      "url": "https://civitai.com/models/1529361",
+      "source_id": "civitai-models",
+      "source_name": "Civitai (신규 모델·LoRA)",
+      "tier": "T1",
+      "topics": [
+        "image",
+        "video",
+        "tools"
+      ],
+      "published": "2026-12-03T21:43:05.667000+00:00",
+      "summary_raw": "Hey Everyone! Reviews, Hearts, Likes etc. are very appreciated! The outcome of your generations may vary depending on the additional settings, you're using, so they might differ from my sample images. I usually upscale my Images with Hires. fix or Ultimate SD Upscale",
+      "signal": "normal",
+      "ad_filter": "normal",
+      "extra": {
+        "downloads": 1913,
+        "rating": 0,
+        "pre_filtered": true
+      },
+      "title_ko": "아토믹 하트 쌍둥이 IllustriousXL LoRA 출시",
+      "summary_ko": "게임 아토믹 하트의 쌍둥이 캐릭터를 구현하는 IllustriousXL 기반 LoRA가 공유됐다. 사용자 설정에 따라 생성 결과가 달라질 수 있다.",
+      "bullets": [
+        "아토믹 하트 쌍둥이 캐릭터 구현",
+        "설정 및 업스케일에 따라 결과 다변화",
+        "Hires. fix 사용 권장"
+      ],
+      "category": "minor",
+      "score": 0.8038,
+      "cluster_id": 4,
+      "related": [],
+      "drop_reason": "",
+      "published_kst": "2026-12-04T06:43:05.667000+09:00",
+      "uid": "71c64b98c5ff",
+      "domain": "civitai.com"
+    },
+    {
+      "title": "Yuuka Ishinomori",
+      "url": "https://civitai.com/models/654137",
+      "source_id": "civitai-models",
+      "source_name": "Civitai (신규 모델·LoRA)",
+      "tier": "T1",
+      "topics": [
+        "image",
+        "video",
+        "tools"
+      ],
+      "published": "2026-12-03T21:32:42.704000+00:00",
+      "summary_raw": "Yuuka Ishinomori in youkai watch. trigger: yuuka MOSS version trigger: ishinomori yuuka",
+      "signal": "normal",
+      "ad_filter": "normal",
+      "extra": {
+        "downloads": 406,
+        "rating": 0,
+        "pre_filtered": true
+      },
+      "title_ko": "요괴워치 이시노모리 유우카 캐릭터 LoRA 등장",
+      "summary_ko": "요괴워치의 이시노모리 유우카 캐릭터를 생성할 수 있는 LoRA가 출시됐다. 지정된 트리거 워드를 통해 모델을 호출할 수 있다.",
+      "bullets": [
+        "요괴워치 유우카 캐릭터 생성 가능",
+        "특정 트리거 워드로 스타일 적용",
+        "MOSS 버전 전용 트리거 지원"
+      ],
+      "category": "minor",
+      "score": 0.8006,
+      "cluster_id": 10,
+      "related": [],
+      "drop_reason": "",
+      "published_kst": "2026-12-04T06:32:42.704000+09:00",
+      "uid": "3f33e0412da1",
+      "domain": "civitai.com"
+    },
+    {
+      "title": "Realistic Rubber & Latex",
+      "url": "https://civitai.com/models/2748761",
+      "source_id": "civitai-models",
+      "source_name": "Civitai (신규 모델·LoRA)",
+      "tier": "T1",
+      "topics": [
+        "image",
+        "video",
+        "tools"
+      ],
+      "published": "2026-12-03T20:50:40.291000+00:00",
+      "summary_raw": "Prompt for latex / rubber and you shall receive it. See example prompts.",
+      "signal": "normal",
+      "ad_filter": "normal",
+      "extra": {
+        "downloads": 527,
+        "rating": 0,
+        "pre_filtered": true
+      },
+      "title_ko": "사실적인 라텍스 질감 표현 LoRA 공개",
+      "summary_ko": "고무와 라텍스 소재의 질감을 사실적으로 구현하는 LoRA가 공개됐다. 프롬프트 입력만으로 해당 재질 효과를 연출할 수 있다.",
+      "bullets": [
+        "고무 및 라텍스 질감 특화 모델",
+        "프롬프트 입력만으로 효과 적용",
+        "예시 프롬프트를 통해 사용법 제공"
+      ],
+      "category": "minor",
+      "score": 0.7877,
+      "cluster_id": 22,
+      "related": [],
+      "drop_reason": "",
+      "published_kst": "2026-12-04T05:50:40.291000+09:00",
+      "uid": "1cc0a6efcb9c",
+      "domain": "civitai.com"
+    },
+    {
+      "title": "tekitouMIX",
+      "url": "https://civitai.com/models/1581526",
+      "source_id": "civitai-models",
+      "source_name": "Civitai (신규 모델·LoRA)",
+      "tier": "T1",
+      "topics": [
+        "image",
+        "video",
+        "tools"
+      ],
+      "published": "2026-12-03T20:14:56.832000+00:00",
+      "summary_raw": "V1.0:自分で使う用に適当に混ぜました。 V2.0:アニメ調・リアル調どちらにも使えるようにいろいろ混ぜました。 V3.0:少しアニメ寄りな画が出来るような気がします。 V4.0:いろいろ新しいチェックポイントがあったので適当に混ぜました。 V5.0:いろいろ新しいチェックポイントがあったので適当に混ぜました。 V6.0:いろいろ新しいチェックポイントがあったので適当に混ぜました。 V7.0:今回はかなりアニメ寄りな画になります。 V8.0:作ってたのにタイミングが合わずこちらには出していませんでした。 V9.0:eroMIXV8.0よりも・・・。",
+      "signal": "normal",
+      "ad_filter": "normal",
+      "extra": {
+        "downloads": 2946,
+        "rating": 0,
+        "pre_filtered": true
+      },
+      "title_ko": "혼합 체크포인트 모델 tekitouMIX V1.0~V9.0 공개",
+      "summary_ko": "다양한 체크포인트 모델을 혼합하여 제작한 tekitouMIX가 V9.0까지 지속적으로 업데이트되었습니다. 버전 업데이트에 따라 애니메이션 스타일과 리얼 스타일을 넘나들며 화풍에 변화를 주었습니다.",
+      "bullets": [
+        "애니메이션 및 리얼 스타일 혼합",
+        "신규 체크포인트 지속 통합",
+        "V7.0 이후 애니메이션 화풍 강화"
+      ],
+      "category": "minor",
+      "score": 0.777,
+      "cluster_id": 31,
+      "related": [],
+      "drop_reason": "",
+      "published_kst": "2026-12-04T05:14:56.832000+09:00",
+      "uid": "99becf30c8f6",
+      "domain": "civitai.com"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Super Simple Anima Workflow!",
+      "url": "https://civitai.com/models/3062444",
+      "source_id": "civitai-models",
+      "source_name": "Civitai (신규 모델·LoRA)",
+      "tier": "T1",
+      "topics": [
+        "video",
+        "tools"
+      ],
+      "published": "2026-12-03T20:33:26.320000+00:00",
+      "summary_raw": "Newly Revised \"Super Simple\" Anima Workflow! Features a Lora Loader, An Up-scaler, Resolution-Selector, CK Attention, Multiple Detailers, (Face, Eyes, Hands, NSFW), Trigger Fetch Node, And Newly Added Camera Control! Small Instructions inside workflow! I tried my best to keep it as BEGINNER FRIENDLY as possible while also Having some moderate Qualities.",
+      "signal": "normal",
+      "ad_filter": "normal",
+      "extra": {
+        "downloads": 212,
+        "rating": 0,
+        "pre_filtered": true
+      },
+      "title_ko": "초보자 맞춤형 Anima 워크플로우 공개",
+      "summary_ko": "초보자도 쉽게 사용할 수 있도록 설계된 신규 Anima 워크플로우가 공개됐다. LoRA 로더, 업스케일러, 카메라 컨트롤 등 다양한 기능을 갖췄다.",
+      "bullets": [
+        "LoRA 로더 및 업스케일러 탑재",
+        "얼굴·손 등 다중 디테일러 지원",
+        "카메라 컨트롤 기능 새롭게 추가"
+      ],
+      "category": "workflow",
+      "score": 1.6954,
+      "cluster_id": 24,
+      "related": [],
+      "drop_reason": "",
+      "published_kst": "2026-12-04T05:33:26.320000+09:00",
+      "uid": "1ea7226972f5",
+      "domain": "civitai.com"
+    },
+    {
+      "title": "The Twins from Atomic Heart [IllustriousXL]",
+      "url": "https://civitai.com/models/1529361",
+      "source_id": "civitai-models",
+      "source_name": "Civitai (신규 모델·LoRA)",
+      "tier": "T1",
+      "topics": [
+        "image",
+        "video",
+        "tools"
+      ],
+      "published": "2026-12-03T21:43:05.667000+00:00",
+      "summary_raw": "Hey Everyone! Reviews, Hearts, Likes etc. are very appreciated! The outcome of your generations may vary depending on the additional settings, you're using, so they might differ from my sample images. I usually upscale my Images with Hires. fix or Ultimate SD Upscale",
+      "signal": "normal",
+      "ad_filter": "normal",
+      "extra": {
+        "downloads": 1913,
+        "rating": 0,
+        "pre_filtered": true
+      },
+      "title_ko": "아토믹 하트 쌍둥이 IllustriousXL LoRA 출시",
+      "summary_ko": "게임 아토믹 하트의 쌍둥이 캐릭터를 구현하는 IllustriousXL 기반 LoRA가 공유됐다. 사용자 설정에 따라 생성 결과가 달라질 수 있다.",
+      "bullets": [
+        "아토믹 하트 쌍둥이 캐릭터 구현",
+        "설정 및 업스케일에 따라 결과 다변화",
+        "Hires. fix 사용 권장"
+      ],
+      "category": "minor",
+      "score": 0.8038,
+      "cluster_id": 4,
+      "related": [],
+      "drop_reason": "",
+      "published_kst": "2026-12-04T06:43:05.667000+09:00",
+      "uid": "71c64b98c5ff",
+      "domain": "civitai.com"
+    },
+    {
+      "title": "Yuuka Ishinomori",
+      "url": "https://civitai.com/models/654137",
+      "source_id": "civitai-models",
+      "source_name": "Civitai (신규 모델·LoRA)",
+      "tier": "T1",
+      "topics": [
+        "image",
+        "video",
+        "tools"
+      ],
+      "published": "2026-12-03T21:32:42.704000+00:00",
+      "summary_raw": "Yuuka Ishinomori in youkai watch. trigger: yuuka MOSS version trigger: ishinomori yuuka",
+      "signal": "normal",
+      "ad_filter": "normal",
+      "extra": {
+        "downloads": 406,
+        "rating": 0,
+        "pre_filtered": true
+      },
+      "title_ko": "요괴워치 이시노모리 유우카 캐릭터 LoRA 등장",
+      "summary_ko": "요괴워치의 이시노모리 유우카 캐릭터를 생성할 수 있는 LoRA가 출시됐다. 지정된 트리거 워드를 통해 모델을 호출할 수 있다.",
+      "bullets": [
+        "요괴워치 유우카 캐릭터 생성 가능",
+        "특정 트리거 워드로 스타일 적용",
+        "MOSS 버전 전용 트리거 지원"
+      ],
+      "category": "minor",
+      "score": 0.8006,
+      "cluster_id": 10,
+      "related": [],
+      "drop_reason": "",
+      "published_kst": "2026-12-04T06:32:42.704000+09:00",
+      "uid": "3f33e0412da1",
+      "domain": "civitai.com"
+    },
+    {
+      "title": "Realistic Rubber & Latex",
+      "url": "https://civitai.com/models/2748761",
+      "source_id": "civitai-models",
+      "source_name": "Civitai (신규 모델·LoRA)",
+      "tier": "T1",
+      "topics": [
+        "image",
+        "video",
+        "tools"
+      ],
+      "published": "2026-12-03T20:50:40.291000+00:00",
+      "summary_raw": "Prompt for latex / rubber and you shall receive it. See example prompts.",
+      "signal": "normal",
+      "ad_filter": "normal",
+      "extra": {
+        "downloads": 527,
+        "rating": 0,
+        "pre_filtered": true
+      },
+      "title_ko": "사실적인 라텍스 질감 표현 LoRA 공개",
+      "summary_ko": "고무와 라텍스 소재의 질감을 사실적으로 구현하는 LoRA가 공개됐다. 프롬프트 입력만으로 해당 재질 효과를 연출할 수 있다.",
+      "bullets": [
+        "고무 및 라텍스 질감 특화 모델",
+        "프롬프트 입력만으로 효과 적용",
+        "예시 프롬프트를 통해 사용법 제공"
+      ],
+      "category": "minor",
+      "score": 0.7877,
+      "cluster_id": 22,
+      "related": [],
+      "drop_reason": "",
+      "published_kst": "2026-12-04T05:50:40.291000+09:00",
+      "uid": "1cc0a6efcb9c",
+      "domain": "civitai.com"
+    },
+    {
+      "title": "tekitouMIX",
+      "url": "https://civitai.com/models/1581526",
+      "source_id": "civitai-models",
+      "source_name": "Civitai (신규 모델·LoRA)",
+      "tier": "T1",
+      "topics": [
+        "image",
+        "video",
+        "tools"
+      ],
+      "published": "2026-12-03T20:14:56.832000+00:00",
+      "summary_raw": "V1.0:自分で使う用に適当に混ぜました。 V2.0:アニメ調・リアル調どちらにも使えるようにいろいろ混ぜました。 V3.0:少しアニメ寄りな画が出来るような気がします。 V4.0:いろいろ新しいチェックポイントがあったので適当に混ぜました。 V5.0:いろいろ新しいチェックポイントがあったので適当に混ぜました。 V6.0:いろいろ新しいチェックポイントがあったので適当に混ぜました。 V7.0:今回はかなりアニメ寄りな画になります。 V8.0:作ってたのにタイミングが合わずこちらには出していませんでした。 V9.0:eroMIXV8.0よりも・・・。",
+      "signal": "normal",
+      "ad_filter": "normal",
+      "extra": {
+        "downloads": 2946,
+        "rating": 0,
+        "pre_filtered": true
+      },
+      "title_ko": "혼합 체크포인트 모델 tekitouMIX V1.0~V9.0 공개",
+      "summary_ko": "다양한 체크포인트 모델을 혼합하여 제작한 tekitouMIX가 V9.0까지 지속적으로 업데이트되었습니다. 버전 업데이트에 따라 애니메이션 스타일과 리얼 스타일을 넘나들며 화풍에 변화를 주었습니다.",
+      "bullets": [
+        "애니메이션 및 리얼 스타일 혼합",
+        "신규 체크포인트 지속 통합",
+        "V7.0 이후 애니메이션 화풍 강화"
+      ],
+      "category": "minor",
+      "score": 0.777,
+      "cluster_id": 31,
+      "related": [],
+      "drop_reason": "",
+      "published_kst": "2026-12-04T05:14:56.832000+09:00",
+      "uid": "99becf30c8f6",
+      "domain": "civitai.com"
+    },
+    {
+      "title": "THM-MOSS_Worfklow",
+      "url": "https://civitai.com/models/3072976",
+      "source_id": "civitai-models",
+      "source_name": "Civitai (신규 모델·LoRA)",
+      "tier": "T1",
+      "topics": [
+        "tools"
+      ],
+      "published": "2026-12-03T20:05:20.320000+00:00",
+      "summary_raw": "It makes great images with MOSS, with only a small modification. Get the missing node from here: https://github.com/TripleHeadedMonkey/ComfyUI-Zlycoris/tree/main For anyone interested in how I reached this point and why such a simple modification can make such a huge difference, a lot of it comes down to how I think about models and the relationships between their weights and conditioning. I’ve spent a long time experimenting with LoRAs and LyCORIS, using both positive and negative weights. Sometimes I’ll train an adapter on what I want to reinforce; other times I’ll train one on the unwanted ",
+      "signal": "normal",
+      "ad_filter": "normal",
+      "extra": {
+        "downloads": 27,
+        "rating": 0,
+        "pre_filtered": true
+      },
+      "title_ko": "MOSS 기반 이미지를 개선하는 THM-MOSS 워크플로우 공개",
+      "summary_ko": "MOSS 모델의 가중치와 컨디셔닝 관계를 활용하여 완성도 높은 이미지를 생성하는 새로운 워크플로우가 공개되었습니다. 해당 워크플로우 사용을 위해서는 전용 ComfyUI 노드가 필요합니다.",
+      "bullets": [
+        "MOSS 모델 전용 효율적 워크플로우",
+        "LoRA 및 LyCORIS 실험 반영",
+        "ComfyUI-Zlycoris 노드 필요"
+      ],
+      "category": "opensource",
+      "score": 0.7719,
+      "cluster_id": 32,
+      "related": [],
+      "drop_reason": "",
+      "published_kst": "2026-12-04T05:05:20.320000+09:00",
+      "uid": "50aca4fed3b8",
+      "domain": "civitai.com"
+    },
+    {
+      "title": "HaDeS MOSS Suite Advanced Workflows",
+      "url": "https://civitai.com/models/3065720",
+      "source_id": "civitai-models",
+      "source_name": "Civitai (신규 모델·LoRA)",
+      "tier": "T1",
+      "topics": [
+        "tools"
+      ],
+      "published": "2026-12-03T20:15:07.674000+00:00",
+      "summary_raw": "HaDeS MOSS Suite Advanced Workflows Advanced workflows for MOSS-Image made with the free HaDeS MOSS Suite : several Suite nodes chained end to end, one run, a finished result. Every version is one workflow with its own video tutorial, and every number in it was measured (details in the Suite's tools/RESULTS.md ). ▶ Video playlist: HaDeS MOSS Suite - Advanced Tutorials https://www.youtube.com/@Devildonia ▶ New to the Suite? Start with the basic workflows: HaDeS MOSS Suite - Basic Workflows → https://civitai.com/models/3039368/hades-moss-suite-basic-workflows You need HaDeS MOSS Suite 0.9.8 or n",
+      "signal": "normal",
+      "ad_filter": "normal",
+      "extra": {
+        "downloads": 321,
+        "rating": 0,
+        "pre_filtered": true
+      },
+      "title_ko": "MOSS-Image용 HaDeS MOSS Suite 고급 워크플로우 출시",
+      "summary_ko": "MOSS-Image 생성을 지원하는 무료 고급 워크플로우 모음이 출시되었습니다. 여러 노드를 체인으로 연결해 단 한 번의 실행으로 결과를 얻을 수 있으며 튜토리얼 비디오가 함께 제공됩니다.",
+      "bullets": [
+        "MOSS-Image 전용 고급 워크플로우",
+        "버전별 비디오 튜토리얼 포함",
+        "HaDeS MOSS Suite 0.9.8 필요"
+      ],
+      "category": "workflow",
+      "score": 0.6734,
+      "cluster_id": 30,
+      "related": [],
+      "drop_reason": "",
+      "published_kst": "2026-12-04T05:15:07.674000+09:00",
+      "uid": "3e202720b0d3",
+      "domain": "civitai.com"
+    },
+    {
+      "title": "Qwen2D Image Sharp VAE",
+      "url": "https://civitai.com/models/3023761",
+      "source_id": "civitai-models",
+      "source_name": "Civitai (신규 모델·LoRA)",
+      "tier": "T1",
+      "topics": [
+        "tools"
+      ],
+      "published": "2026-12-03T20:51:06.280000+00:00",
+      "summary_raw": "Silvermoong's Image Sharp VAE , with Anzhc's Qwen2D process applied to it. All of the quality, 35% of the space, not just on your hard drive but in VRAM as well. The Image Sharp VAE improves on the sharpness of the standard Anima VAE. Credit to Silvermoong and Anzhc. If you like this model, remember to like the original creators'! Works fine on Forge Neo, apparently ComfyUI needs this node .",
+      "signal": "normal",
+      "ad_filter": "normal",
+      "extra": {
+        "downloads": 8,
+        "rating": 0,
+        "pre_filtered": true
+      },
+      "title_ko": "용량과 VRAM 절감한 Qwen2D Image Sharp VAE 출시",
+      "summary_ko": "Silvermoong의 Image Sharp VAE에 Anzhc의 Qwen2D 프로세스를 적용한 신규 VAE가 공개되었습니다. 기존 표준 VAE 대비 선명도를 높이면서 저장공간과 VRAM 사용량을 35% 줄였습니다.",
+      "bullets": [
+        "선명도 향상 및 용량 35% 절감",
+        "VRAM 및 디스크 사용량 감소",
+        "Forge Neo 및 ComfyUI 지원"
+      ],
+      "category": "major_update",
+      "score": 0.6346,
+      "cluster_id": 21,
+      "related": [],
+      "drop_reason": "",
+      "published_kst": "2026-12-04T05:51:06.280000+09:00",
+      "uid": "04f6bba52022",
+      "domain": "civitai.com"
+    },
+    {
+      "title": "HaDeS MOSS Edit - Anime2Photo",
+      "url": "https://civitai.com/models/3072989",
+      "source_id": "civitai-models",
+      "source_name": "Civitai (신규 모델·LoRA)",
+      "tier": "T1",
+      "topics": [
+        "tools"
+      ],
+      "published": "2026-12-03T20:31:16.038000+00:00",
+      "summary_raw": "HaDeS MOSS Edit Anime2Photo SFT v0.1 is an edit LoRA (18.6 MB) for MOSS-Image SFT . It turns an anime or cartoon drawing into a live-action photograph that keeps the drawing's people, pose, framing and clothes. It is made to run inside the Anime to Photo workflow (attached), built with the free HaDeS MOSS Suite for ComfyUI: https://civitai.red/models/3065720/hades-moss-suite-advanced-workflows?modelVersionId=3500966 MOSS Depth Map reads the drawing's depth: the pose and the framing come from it. Prompt Enhancer (detailed): MOSS-Image's own text encoder (Qwen3.5) looks at the drawing and descri",
+      "signal": "normal",
+      "ad_filter": "normal",
+      "extra": {
+        "downloads": 39,
+        "rating": 0,
+        "pre_filtered": true
+      },
+      "title_ko": "애니메이션을 실사 사진으로 변환하는 HaDeS MOSS Edit 출시",
+      "summary_ko": "MOSS-Image SFT용 편집 LoRA인 HaDeS MOSS Edit Anime2Photo SFT v0.1이 공개되었습니다. 애니메이션이나 만화 그림의 인물, 포즈, 구도, 의상을 유지하면서 실사 사진으로 변환합니다. ComfyUI용 HaDeS MOSS Suite로 구축된 전용 워크플로우에서 동작합니다.",
+      "bullets": [
+        "애니메이션 그림을 실사 사진으로 변환하는 18.6MB LoRA",
+        "원본의 포즈·구도·의상 및 인물 특징 유지",
+        "ComfyUI 기반 HaDeS MOSS Suite 워크플로우 활용"
+      ],
+      "category": "workflow",
+      "score": 0.6315,
+      "cluster_id": 26,
+      "related": [],
+      "drop_reason": "",
+      "published_kst": "2026-12-04T05:31:16.038000+09:00",
+      "uid": "5e47ee4b860e",
+      "domain": "civitai.com"
+    },
+    {
+      "title": "Flux 3.1 Image",
+      "url": "https://bfl.ai/blog/flux-3-1",
+      "source_id": "hn-visual-ai",
+      "source_name": "Hacker News (키워드 필터)",
+      "tier": "T2",
+      "topics": [
+        "image"
+      ],
+      "published": "2026-12-03T18:30:20+00:00",
+      "summary_raw": "",
+      "signal": "normal",
+      "ad_filter": "normal",
+      "extra": {
+        "points": 57,
+        "comments": 11,
+        "hn_id": "50750293"
+      },
+      "title_ko": "Flux 3.1 Image 관련 최신 소식 등록",
+      "summary_ko": "Hacker News에 Flux 3.1 Image 항목이 새롭게 등록되었습니다. 상세 내용은 공개되지 않았습니다.",
+      "bullets": [
+        "Hacker News에 관련 키워드 등록",
+        "세부 정보 미공개"
+      ],
+      "category": "model_release",
+      "score": 0.627,
+      "cluster_id": 34,
+      "related": [],
+      "drop_reason": "",
+      "published_kst": "2026-12-04T03:30:20+09:00",
+      "uid": "60c467420047",
+      "domain": "bfl.ai"
+    },
+    {
+      "title": "Toga Himiko (MHA) [Flux.2 Klein 9B / 9B Base]",
+      "url": "https://civitai.com/models/3073004",
+      "source_id": "civitai-models",
+      "source_name": "Civitai (신규 모델·LoRA)",
+      "tier": "T1",
+      "topics": [
+        "image",
+        "tools"
+      ],
+      "published": "2026-12-03T21:29:31.202000+00:00",
+      "summary_raw": "This model was tested with the Distilled and the Base model of the Flux.2 Klein 9B family! This is the first model I ever made and I am pretty happy how it turned out. It's trained on a 5090 with 54 images with different artstyles and resolutions from 0.8-3MP to keep the model itself mostly neutral for artstyles and image sizes. I trained it on Rank/Alpha: 8, Learning Rate: 0.0001 and 3000 Steps with my own custom made training UI using the FP8 version of the base model. It still works with the full BF16 base or distilled models. I tested the LoRa on them. This model was designed with two Trig",
+      "signal": "normal",
+      "ad_filter": "normal",
+      "extra": {
+        "downloads": 5,
+        "rating": 0,
+        "pre_filtered": true
+      },
+      "title_ko": "FLUX.2 Klein 9B 기반 Toga Himiko LoRA 공개",
+      "summary_ko": "FLUX.2 Klein 9B Distilled 및 Base 모델에서 테스트된 Toga Himiko 캐릭터 LoRA가 출시되었습니다. 5090 환경에서 다양한 화풍과 해상도의 이미지 54장으로 학습을 진행했습니다. FP8 체크포인트를 사용해 학습되었으며 BF16 원본 및 Distilled 모델과 호환됩니다.",
+      "bullets": [
+        "FLUX.2 Klein 9B 베이스 및 디스틸 모델 지원",
+        "5090에서 이미지 54장으로 3000 스텝 파인튜닝",
+        "화풍과 해상도에 중립성을 갖추도록 설계"
+      ],
+      "category": "benchmark",
+      "score": 0.542,
+      "cluster_id": 12,
+      "related": [],
+      "drop_reason": "",
+      "published_kst": "2026-12-04T06:29:31.202000+09:00",
+      "uid": "afce5cdded31",
+      "domain": "civitai.com"
+    },
+    {
+      "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+      "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing",
+      "source_id": "arstechnica-ai",
+      "source_name": "Ars Technica AI",
+      "tier": "T3",
+      "topics": [
+        "industry"
+      ],
+      "published": "2026-12-03T18:39:06+00:00",
+      "summary_raw": "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says.",
+      "signal": "normal",
+      "ad_filter": "normal",
+      "extra": {},
+      "title_ko": "마이크로소프트, 데이터 센터 소음 문제로 주민들에 피소",
+      "summary_ko": "마이크로소프트와 연계된 뉴저지 데이터 센터의 24시간 연속 소음 및 고주파음으로 인해 지역 주민들이 소송을 제기했습니다. 원고 측은 데이터 센터의 소음이 아이들의 삶을 파괴하고 있다고 주장했습니다.",
+      "bullets": [
+        "뉴저지 데이터 센터 소음으로 주민들이 소송 제기",
+        "24시간 지속되는 고주파음 및 소음 피해 호소",
+        "아이들의 생활 환경 파괴 주장"
+      ],
+      "category": "industry",
+      "score": 0.1119,
+      "cluster_id": 33,
+      "related": [],
+      "drop_reason": "",
+      "published_kst": "2026-12-04T03:39:06+09:00",
+      "uid": "c5a025eff7a5",
+      "domain": "arstechnica.com"
+    }
+  ],
+  "tldr": [
+    "MOSS 및 FLUX 기반 최신 워크플로우와 효율성을 높인 이미지 생성 자원이 커뮤니티를 중심으로 대거 공유되었습니다.",
+    "특정 캐릭터 표현 및 질감 제어를 돕는 세분화된 LoRA 모델이 늘어나며 맞춤형 이미지 합성 생태계가 한층 정교해졌습니다."
+  ],
+  "dropped": [
+    {
+      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex",
+      "source": "Ars Technica AI",
+      "tier": "T3",
+      "reason": "주제 무관"
+    },
+    {
+      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "url": "https://theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "source": "The Verge AI",
+      "tier": "T3",
+      "reason": "주제 무관"
+    },
+    {
+      "title": "zvlena",
+      "url": "https://civitai.com/models/3072970",
+      "source": "Civitai (신규 모델·LoRA)",
+      "tier": "T1",
+      "reason": "제목 너무 짧음"
+    },
+    {
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet",
+      "source": "TechCrunch AI",
+      "tier": "T3",
+      "reason": "주제 무관"
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling",
+      "source": "TechCrunch AI",
+      "tier": "T3",
+      "reason": "주제 무관"
+    },
+    {
+      "title": "Google has a new game-making tool for ‘co-creation’ with AI",
+      "url": "https://theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+      "source": "The Verge AI",
+      "tier": "T3",
+      "reason": "주제 무관"
+    },
+    {
+      "title": "My AI shopping agent failed me on Black Friday",
+      "url": "https://theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+      "source": "The Verge AI",
+      "tier": "T3",
+      "reason": "주제 무관"
+    },
+    {
+      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+      "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says",
+      "source": "TechCrunch AI",
+      "tier": "T3",
+      "reason": "주제 무관"
+    },
+    {
+      "title": "LinkedIn still has a ton of AI posts",
+      "url": "https://theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
+      "source": "The Verge AI",
+      "tier": "T3",
+      "reason": "주제 무관"
+    },
+    {
+      "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers",
+      "source": "Google Research Blog",
+      "tier": "T0",
+      "reason": "주제 무관"
+    },
+    {
+      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025",
+      "source": "TechCrunch AI",
+      "tier": "T3",
+      "reason": "주제 무관"
+    },
+    {
+      "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+      "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup",
+      "source": "TechCrunch AI",
+      "tier": "T3",
+      "reason": "주제 무관"
+    },
+    {
+      "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
+      "url": "https://theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+      "source": "The Verge AI",
+      "tier": "T3",
+      "reason": "주제 무관"
+    },
+    {
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "source": "Hugging Face Blog",
+      "tier": "T1",
+      "reason": "주제 무관"
+    },
+    {
+      "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+      "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties",
+      "source": "TechCrunch AI",
+      "tier": "T3",
+      "reason": "주제 무관"
+    },
+    {
+      "title": "Dew’s new web browser is an Arc alternative with AI agents",
+      "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents",
+      "source": "TechCrunch AI",
+      "tier": "T3",
+      "reason": "주제 무관"
+    },
+    {
+      "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
+      "url": "https://theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+      "source": "The Verge AI",
+      "tier": "T3",
+      "reason": "주제 무관"
+    },
+    {
+      "title": "The head of Zocdoc is preparing for a world without websites",
+      "url": "https://theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
+      "source": "The Verge AI",
+      "tier": "T3",
+      "reason": "주제 무관"
+    },
+    {
+      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+      "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress",
+      "source": "TechCrunch AI",
+      "tier": "T3",
+      "reason": "주제 무관"
+    },
+    {
+      "title": "What formal verification is in reality",
+      "url": "https://formalverification.fail/",
+      "source": "Hacker News (키워드 필터)",
+      "tier": "T2",
+      "reason": "주제 무관"
+    },
+    {
+      "title": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "source": "OpenAI News",
+      "tier": "T0",
+      "reason": "주제 무관"
+    },
+    {
+      "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+      "url": "https://theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+      "source": "The Verge AI",
+      "tier": "T3",
+      "reason": "주제 무관"
+    },
+    {
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "source": "OpenAI News",
+      "tier": "T0",
+      "reason": "주제 무관"
+    },
+    {
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "source": "Hugging Face Blog",
+      "tier": "T1",
+      "reason": "주제 무관"
+    },
+    {
+      "title": "Cloudflare CEO suggests RSA and ECC compromised",
+      "url": "https://twitter.com/eastdakota/status/2128333858798186982",
+      "source": "Hacker News (키워드 필터)",
+      "tier": "T2",
+      "reason": "주제 무관"
+    },
+    {
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex",
+      "source": "TechCrunch AI",
+      "tier": "T3",
+      "reason": "주제 무관"
+    }
+  ],
+  "reports": [
+    {
+      "source_id": "adobe-firefly-blog",
+      "source_name": "Adobe Firefly Blog",
+      "tier": "T0",
+      "collected": 0,
+      "kept": 0,
+      "ok": false,
+      "error": "HTTP 404 · 404",
+      "elapsed_ms": 183
+    },
+    {
+      "source_id": "bfl-blog",
+      "source_name": "Black Forest Labs (FLUX)",
+      "tier": "T0",
+      "collected": 1,
+      "kept": 0,
+      "ok": true,
+      "error": "",
+      "elapsed_ms": 521
+    },
+    {
+      "source_id": "bytedance-seed",
+      "source_name": "ByteDance Seed (Seedance / Seedream)",
+      "tier": "T0",
+      "collected": 0,
+      "kept": 0,
+      "ok": false,
+      "error": "목록에서 글 링크를 찾지 못함 · link_pattern 확인 필요",
+      "elapsed_ms": 905
+    },
+    {
+      "source_id": "deepmind-blog",
+      "source_name": "Google DeepMind Blog",
+      "tier": "T0",
+      "collected": 100,
+      "kept": 0,
+      "ok": true,
+      "error": "",
+      "elapsed_ms": 328
+    },
+    {
+      "source_id": "google-research-blog",
+      "source_name": "Google Research Blog",
+      "tier": "T0",
+      "collected": 100,
+      "kept": 0,
+      "ok": true,
+      "error": "",
+      "elapsed_ms": 457
+    },
+    {
+      "source_id": "hunyuan-video-releases",
+      "source_name": "Tencent HunyuanVideo (GitHub Releases)",
+      "tier": "T0",
+      "collected": 1,
+      "kept": 0,
+      "ok": true,
+      "error": "",
+      "elapsed_ms": 201
+    },
+    {
+      "source_id": "kling-updates",
+      "source_name": "Kling AI (Kuaishou)",
+      "tier": "T0",
+      "collected": 0,
+      "kept": 0,
+      "ok": false,
+      "error": "목록에서 글 링크를 찾지 못함 · link_pattern 확인 필요",
+      "elapsed_ms": 1008
+    },
+    {
+      "source_id": "lightricks-ltx-releases",
+      "source_name": "Lightricks LTX-2 (GitHub Releases)",
+      "tier": "T0",
+      "collected": 10,
+      "kept": 0,
+      "ok": true,
+      "error": "",
+      "elapsed_ms": 382
+    },
+    {
+      "source_id": "luma-news",
+      "source_name": "Luma AI (Ray / Dream Machine)",
+      "tier": "T0",
+      "collected": 0,
+      "kept": 0,
+      "ok": true,
+      "error": "",
+      "elapsed_ms": 646
+    },
+    {
+      "source_id": "midjourney-updates",
+      "source_name": "Midjourney",
+      "tier": "T0",
+      "collected": 0,
+      "kept": 0,
+      "ok": false,
+      "error": "HTTP 403 · Just a moment... <meta http-equiv=\"content-security-policy\" content=\"default-src &#39;none&#39;; script-src &#39;nonce-pSrPA41AoTMfTV59VGLj5a&#39; &#39;unsafe-eval&#39; https://cha",
+      "elapsed_ms": 181
+    },
+    {
+      "source_id": "minimax-hailuo",
+      "source_name": "MiniMax / Hailuo",
+      "tier": "T0",
+      "collected": 0,
+      "kept": 0,
+      "ok": true,
+      "error": "",
+      "elapsed_ms": 851
+    },
+    {
+      "source_id": "openai-news",
+      "source_name": "OpenAI News",
+      "tier": "T0",
+      "collected": 1444,
+      "kept": 0,
+      "ok": true,
+      "error": "",
+      "elapsed_ms": 427
+    },
+    {
+      "source_id": "pika-blog",
+      "source_name": "Pika",
+      "tier": "T0",
+      "collected": 0,
+      "kept": 0,
+      "ok": true,
+      "error": "",
+      "elapsed_ms": 465
+    },
+    {
+      "source_id": "qwen-blog",
+      "source_name": "Qwen (Alibaba) Blog",
+      "tier": "T0",
+      "collected": 44,
+      "kept": 0,
+      "ok": true,
+      "error": "",
+      "elapsed_ms": 78
+    },
+    {
+      "source_id": "runway-news",
+      "source_name": "Runway",
+      "tier": "T0",
+      "collected": 0,
+      "kept": 0,
+      "ok": true,
+      "error": "",
+      "elapsed_ms": 459
+    },
+    {
+      "source_id": "stability-news",
+      "source_name": "Stability AI",
+      "tier": "T0",
+      "collected": 20,
+      "kept": 0,
+      "ok": true,
+      "error": "",
+      "elapsed_ms": 1029
+    },
+    {
+      "source_id": "wan-releases",
+      "source_name": "Alibaba Wan (GitHub Releases)",
+      "tier": "T0",
+      "collected": 0,
+      "kept": 0,
+      "ok": true,
+      "error": "",
+      "elapsed_ms": 162
+    },
+    {
+      "source_id": "arxiv-cv",
+      "source_name": "arXiv cs.CV (필터링)",
+      "tier": "T1",
+      "collected": 0,
+      "kept": 0,
+      "ok": false,
+      "error": "HTTP 429 · Rate exceeded.",
+      "elapsed_ms": 12591
+    },
+    {
+      "source_id": "banodoco",
+      "source_name": "Banodoco",
+      "tier": "T1",
+      "collected": 0,
+      "kept": 0,
+      "ok": false,
+      "error": "ConnectError: [Errno -2] Name or service not known",
+      "elapsed_ms": 178
+    },
+    {
+      "source_id": "civitai-models",
+      "source_name": "Civitai (신규 모델·LoRA)",
+      "tier": "T1",
+      "collected": 40,
+      "kept": 10,
+      "ok": true,
+      "error": "",
+      "elapsed_ms": 335
+    },
+    {
+      "source_id": "comfyui-blog",
+      "source_name": "ComfyUI Blog",
+      "tier": "T1",
+      "collected": 20,
+      "kept": 0,
+      "ok": true,
+      "error": "",
+      "elapsed_ms": 282
+    },
+    {
+      "source_id": "comfyui-releases",
+      "source_name": "ComfyUI (GitHub Releases)",
+      "tier": "T1",
+      "collected": 10,
+      "kept": 0,
+      "ok": true,
+      "error": "",
+      "elapsed_ms": 703
+    },
+    {
+      "source_id": "fal-blog",
+      "source_name": "fal.ai Blog",
+      "tier": "T1",
+      "collected": 15,
+      "kept": 0,
+      "ok": true,
+      "error": "",
+      "elapsed_ms": 319
+    },
+    {
+      "source_id": "huggingface-blog",
+      "source_name": "Hugging Face Blog",
+      "tier": "T1",
+      "collected": 926,
+      "kept": 0,
+      "ok": true,
+      "error": "",
+      "elapsed_ms": 274
+    },
+    {
+      "source_id": "huggingface-papers",
+      "source_name": "Hugging Face Papers (Daily)",
+      "tier": "T1",
+      "collected": 63,
+      "kept": 0,
+      "ok": true,
+      "error": "",
+      "elapsed_ms": 233
+    },
+    {
+      "source_id": "replicate-blog",
+      "source_name": "Replicate Blog",
+      "tier": "T1",
+      "collected": 125,
+      "kept": 0,
+      "ok": true,
+      "error": "",
+      "elapsed_ms": 494
+    },
+    {
+      "source_id": "hn-visual-ai",
+      "source_name": "Hacker News (키워드 필터)",
+      "tier": "T2",
+      "collected": 258,
+      "kept": 1,
+      "ok": true,
+      "error": "",
+      "elapsed_ms": 7045
+    },
+    {
+      "source_id": "reddit-aivideo",
+      "source_name": "r/aivideo",
+      "tier": "T2",
+      "collected": 0,
+      "kept": 0,
+      "ok": false,
+      "error": "레딧 차단(데이터센터 IP) — 건너뜀",
+      "elapsed_ms": 242
+    },
+    {
+      "source_id": "reddit-comfyui",
+      "source_name": "r/comfyui",
+      "tier": "T2",
+      "collected": 0,
+      "kept": 0,
+      "ok": false,
+      "error": "레딧 차단(데이터센터 IP) — 건너뜀",
+      "elapsed_ms": 111
+    },
+    {
+      "source_id": "reddit-stablediffusion",
+      "source_name": "r/StableDiffusion",
+      "tier": "T2",
+      "collected": 0,
+      "kept": 0,
+      "ok": false,
+      "error": "HTTP 404 · 2026-12-03T22:02:55Z https://rss.reddit.com/ Not Found",
+      "elapsed_ms": 152
+    },
+    {
+      "source_id": "arstechnica-ai",
+      "source_name": "Ars Technica AI",
+      "tier": "T3",
+      "collected": 20,
+      "kept": 1,
+      "ok": true,
+      "error": "",
+      "elapsed_ms": 391
+    },
+    {
+      "source_id": "techcrunch-ai",
+      "source_name": "TechCrunch AI",
+      "tier": "T3",
+      "collected": 20,
+      "kept": 0,
+      "ok": true,
+      "error": "",
+      "elapsed_ms": 71
+    },
+    {
+      "source_id": "theverge-ai",
+      "source_name": "The Verge AI",
+      "tier": "T3",
+      "collected": 10,
+      "kept": 0,
+      "ok": true,
+      "error": "",
+      "elapsed_ms": 132
+    },
+    {
+      "source_id": "venturebeat-ai",
+      "source_name": "VentureBeat AI",
+      "tier": "T3",
+      "collected": 0,
+      "kept": 0,
+      "ok": false,
+      "error": "HTTP 429 · Vercel Security Checkpoint .spinner[data-astro-cid-ijmsm3te]{flex-direction:column;justify-content:center;align-items:center;display:flex}.spinner-circle[data-astro-cid-ijmsm3te]{t",
+      "elapsed_ms": 172
+    },
+    {
+      "source_id": "yt-curious-refuge",
+      "source_name": "Curious Refuge",
+      "tier": "T4",
+      "collected": 15,
+      "kept": 0,
+      "ok": true,
+      "error": "",
+      "elapsed_ms": 198
+    },
+    {
+      "source_id": "yt-latent-vision",
+      "source_name": "Latent Vision (Matteo Spinelli)",
+      "tier": "T4",
+      "collected": 15,
+      "kept": 0,
+      "ok": true,
+      "error": "",
+      "elapsed_ms": 172
+    },
+    {
+      "source_id": "yt-mattvidpro",
+      "source_name": "MattVidPro AI",
+      "tier": "T4",
+      "collected": 15,
+      "kept": 0,
+      "ok": true,
+      "error": "",
+      "elapsed_ms": 16
+    },
+    {
+      "source_id": "yt-mickmumpitz",
+      "source_name": "Mickmumpitz",
+      "tier": "T4",
+      "collected": 15,
+      "kept": 0,
+      "ok": true,
+      "error": "",
+      "elapsed_ms": 74
+    },
+    {
+      "source_id": "yt-nerdy-rodent",
+      "source_name": "Nerdy Rodent",
+      "tier": "T4",
+      "collected": 15,
+      "kept": 0,
+      "ok": true,
+      "error": "",
+      "elapsed_ms": 269
+    },
+    {
+      "source_id": "yt-olivio-sarikas",
+      "source_name": "Olivio Sarikas",
+      "tier": "T4",
+      "collected": 15,
+      "kept": 0,
+      "ok": true,
+      "error": "",
+      "elapsed_ms": 17
+    },
+    {
+      "source_id": "yt-scott-detweiler",
+      "source_name": "Scott Detweiler",
+      "tier": "T4",
+      "collected": 15,
+      "kept": 0,
+      "ok": true,
+      "error": "",
+      "elapsed_ms": 16
+    },
+    {
+      "source_id": "yt-sebastian-kamph",
+      "source_name": "Sebastian Kamph",
+      "tier": "T4",
+      "collected": 15,
+      "kept": 0,
+      "ok": true,
+      "error": "",
+      "elapsed_ms": 15
+    },
+    {
+      "source_id": "yt-theoretically-media",
+      "source_name": "Theoretically Media",
+      "tier": "T4",
+      "collected": 15,
+      "kept": 0,
+      "ok": true,
+      "error": "",
+      "elapsed_ms": 234
+    }
+  ],
+  "stats": {
+    "collected": 3362,
+    "in_window": 65,
+    "screened": 39,
+    "clustered": 36,
+    "merged": 3,
+    "sources_total": 43,
+    "sources_ok": 33,
+    "translate_engine": "gemini",
+    "translate_status": "번역 12/12건 · 캐시 0건",
+    "tldr_status": "2줄",
+    "translated": 12,
+    "dropped_reasons": {
+      "주제 무관": 25,
+      "제목 너무 짧음": 1
+    }
+  },
+  "rankings": {
+    "fetched_at": "2026-12-03T22:09:28.636685+00:00",
+    "attribution": "Artificial Analysis",
+    "source_url": "https://artificialanalysis.ai/",
+    "boards": [
+      {
+        "id": "text-to-video",
+        "label": "텍스트 → 영상",
+        "kind": "media",
+        "rows": [
+          {
+            "name": "HeyGen Video 1",
+            "creator": "HeyGen",
+            "score": 1145.0,
+            "ci": 13,
+            "price": null,
+            "price_unit": "",
+            "released": null,
+            "rank": 1,
+            "delta": 0,
+            "is_new": false
+          },
+          {
+            "name": "MAGI-2",
+            "creator": "Sand.ai",
+            "score": 1143.0,
+            "ci": 14,
+            "price": null,
+            "price_unit": "",
+            "released": null,
+            "rank": 2,
+            "delta": 0,
+            "is_new": false
+          },
+          {
+            "name": "Utopai X",
+            "creator": "Utopai Studios",
+            "score": 1141.0,
+            "ci": 15,
+            "price": null,
+            "price_unit": "",
+            "released": null,
+            "rank": 3,
+            "delta": 0,
+            "is_new": false
+          },
+          {
+            "name": "Hyperflow H3",
+            "creator": "Video Rebirth",
+            "score": 1140.0,
+            "ci": 14,
+            "price": null,
+            "price_unit": "",
+            "released": null,
+            "rank": 4,
+            "delta": 0,
+            "is_new": false
+          },
+          {
+            "name": "MiniMax H3 Max",
+            "creator": "Fal",
+            "score": 1138.0,
+            "ci": 15,
+            "price": null,
+            "price_unit": "",
+            "released": null,
+            "rank": 5,
+            "delta": 0,
+            "is_new": false
+          },
+          {
+            "name": "FLUX 3 Max",
+            "creator": "Fal",
+            "score": 1138.0,
+            "ci": 15,
+            "price": null,
+            "price_unit": "",
+            "released": null,
+            "rank": 6,
+            "delta": 0,
+            "is_new": false
+          },
+          {
+            "name": "Wan 3.0",
+            "creator": "Alibaba",
+            "score": 1137.0,
+            "ci": 14,
+            "price": null,
+            "price_unit": "",
+            "released": null,
+            "rank": 7,
+            "delta": 0,
+            "is_new": false
+          },
+          {
+            "name": "MiniMax H3 (768p)",
+            "creator": "MiniMax",
+            "score": 1127.0,
+            "ci": 14,
+            "price": null,
+            "price_unit": "",
+            "released": null,
+            "rank": 8,
+            "delta": 0,
+            "is_new": false
+          }
+        ],
+        "note": ""
+      },
+      {
+        "id": "image-to-video",
+        "label": "이미지 → 영상",
+        "kind": "media",
+        "rows": [
+          {
+            "name": "MAGI-2",
+            "creator": "Sand.ai",
+            "score": 1153.0,
+            "ci": 14,
+            "price": null,
+            "price_unit": "",
+            "released": null,
+            "rank": 1,
+            "delta": 0,
+            "is_new": false
+          },
+          {
+            "name": "Utopai X",
+            "creator": "Utopai Studios",
+            "score": 1149.0,
+            "ci": 15,
+            "price": null,
+            "price_unit": "",
+            "released": null,
+            "rank": 2,
+            "delta": 0,
+            "is_new": false
+          },
+          {
+            "name": "Kling 4.0",
+            "creator": "KlingAI",
+            "score": 1132.0,
+            "ci": 16,
+            "price": null,
+            "price_unit": "",
+            "released": null,
+            "rank": 3,
+            "delta": 0,
+            "is_new": false
+          },
+          {
+            "name": "HiDream-O1-Video-1.1",
+            "creator": "HiDream",
+            "score": 1130.0,
+            "ci": 14,
+            "price": null,
+            "price_unit": "",
+            "released": null,
+            "rank": 4,
+            "delta": 0,
+            "is_new": false
+          },
+          {
+            "name": "Dreamina Seedance 2.5",
+            "creator": "ByteDance Seed",
+            "score": 1127.0,
+            "ci": 15,
+            "price": null,
+            "price_unit": "",
+            "released": null,
+            "rank": 5,
+            "delta": 0,
+            "is_new": false
+          },
+          {
+            "name": "MiniMax H3 Max",
+            "creator": "Fal",
+            "score": 1124.0,
+            "ci": 15,
+            "price": null,
+            "price_unit": "",
+            "released": null,
+            "rank": 6,
+            "delta": 0,
+            "is_new": false
+          },
+          {
+            "name": "Hyperflow H3",
+            "creator": "Video Rebirth",
+            "score": 1123.0,
+            "ci": 15,
+            "price": null,
+            "price_unit": "",
+            "released": null,
+            "rank": 7,
+            "delta": 0,
+            "is_new": false
+          },
+          {
+            "name": "Bach 1.0 Pro",
+            "creator": "Video Rebirth",
+            "score": 1123.0,
+            "ci": 15,
+            "price": null,
+            "price_unit": "",
+            "released": null,
+            "rank": 8,
+            "delta": 0,
+            "is_new": false
+          }
+        ],
+        "note": ""
+      },
+      {
+        "id": "text-to-image",
+        "label": "텍스트 → 이미지",
+        "kind": "media",
+        "rows": [
+          {
+            "name": "GPT Image 2.6 Sunburst (max)",
+            "creator": "OpenAI",
+            "score": 1266.0,
+            "ci": 14,
+            "price": null,
+            "price_unit": "",
+            "released": null,
+            "rank": 1,
+            "delta": 0,
+            "is_new": false
+          },
+          {
+            "name": "GPT Image 2.5 Sunburst (max)",
+            "creator": "OpenAI",
+            "score": 1228.0,
+            "ci": 10,
+            "price": null,
+            "price_unit": "",
+            "released": null,
+            "rank": 2,
+            "delta": 0,
+            "is_new": false
+          },
+          {
+            "name": "GPT Image 2.6 Flare (max)",
+            "creator": "OpenAI",
+            "score": 1227.0,
+            "ci": 12,
+            "price": null,
+            "price_unit": "",
+            "released": null,
+            "rank": 3,
+            "delta": 0,
+            "is_new": false
+          },
+          {
+            "name": "MAI-Image-2.7",
+            "creator": "Microsoft AI",
+            "score": 1215.0,
+            "ci": 13,
+            "price": null,
+            "price_unit": "",
+            "released": null,
+            "rank": 4,
+            "delta": 0,
+            "is_new": false
+          },
+          {
+            "name": "GPT Image 2.5 Flare (max)",
+            "creator": "OpenAI",
+            "score": 1212.0,
+            "ci": 10,
+            "price": null,
+            "price_unit": "",
+            "released": null,
+            "rank": 5,
+            "delta": 0,
+            "is_new": false
+          },
+          {
+            "name": "GPT Image 2 (high)",
+            "creator": "OpenAI",
+            "score": 1195.0,
+            "ci": 11,
+            "price": null,
+            "price_unit": "",
+            "released": null,
+            "rank": 6,
+            "delta": 0,
+            "is_new": false
+          },
+          {
+            "name": "FLUX 3.1 Image (Quality)",
+            "creator": "Black Forest Labs",
+            "score": 1185.0,
+            "ci": 12,
+            "price": null,
+            "price_unit": "",
+            "released": null,
+            "rank": 7,
+            "delta": null,
+            "is_new": true
+          },
+          {
+            "name": "FLUX 3.1 Image (Fast)",
+            "creator": "Black Forest Labs",
+            "score": 1184.0,
+            "ci": 12,
+            "price": null,
+            "price_unit": "",
+            "released": null,
+            "rank": 8,
+            "delta": null,
+            "is_new": true
+          }
+        ],
+        "note": ""
+      },
+      {
+        "id": "image-editing",
+        "label": "이미지 편집",
+        "kind": "media",
+        "rows": [
+          {
+            "name": "MAI-Image-2.7",
+            "creator": "Microsoft AI",
+            "score": 1218.0,
+            "ci": 14,
+            "price": null,
+            "price_unit": "",
+            "released": null,
+            "rank": 1,
+            "delta": 0,
+            "is_new": false
+          },
+          {
+            "name": "GPT Image 2.6 Sunburst (max)",
+            "creator": "OpenAI",
+            "score": 1211.0,
+            "ci": 13,
+            "price": null,
+            "price_unit": "",
+            "released": null,
+            "rank": 2,
+            "delta": 0,
+            "is_new": false
+          },
+          {
+            "name": "GPT Image 2.6 Flare (max)",
+            "creator": "OpenAI",
+            "score": 1206.0,
+            "ci": 13,
+            "price": null,
+            "price_unit": "",
+            "released": null,
+            "rank": 3,
+            "delta": 0,
+            "is_new": false
+          },
+          {
+            "name": "GPT Image 2.5 Sunburst (max)",
+            "creator": "OpenAI",
+            "score": 1203.0,
+            "ci": 11,
+            "price": null,
+            "price_unit": "",
+            "released": null,
+            "rank": 4,
+            "delta": 0,
+            "is_new": false
+          },
+          {
+            "name": "GPT Image 2.5 Flare (max)",
+            "creator": "OpenAI",
+            "score": 1187.0,
+            "ci": 10,
+            "price": null,
+            "price_unit": "",
+            "released": null,
+            "rank": 5,
+            "delta": 0,
+            "is_new": false
+          },
+          {
+            "name": "Kling Image 4.0",
+            "creator": "KlingAI",
+            "score": 1184.0,
+            "ci": 13,
+            "price": null,
+            "price_unit": "",
+            "released": null,
+            "rank": 6,
+            "delta": 0,
+            "is_new": false
+          },
+          {
+            "name": "MAI-Image-2.7-Flash",
+            "creator": "Microsoft AI",
+            "score": 1180.0,
+            "ci": 13,
+            "price": null,
+            "price_unit": "",
+            "released": null,
+            "rank": 7,
+            "delta": 0,
+            "is_new": false
+          },
+          {
+            "name": "FLUX 3.1 Image (Quality)",
+            "creator": "Black Forest Labs",
+            "score": 1171.0,
+            "ci": 13,
+            "price": null,
+            "price_unit": "",
+            "released": null,
+            "rank": 8,
+            "delta": null,
+            "is_new": true
+          }
+        ],
+        "note": ""
+      },
+      {
+        "id": "language",
+        "label": "언어모델 (지능·가격)",
+        "kind": "language",
+        "rows": [
+          {
+            "name": "Claude Opus 5.5 (Max, Default Fallback)",
+            "creator": "Anthropic",
+            "score": 59.0,
+            "ci": null,
+            "price": 20.0,
+            "price_unit": "$/1M",
+            "released": "2026-09-22",
+            "rank": 1,
+            "delta": 0,
+            "is_new": false
+          },
+          {
+            "name": "Gemini 4 Carbon (Medium)",
+            "creator": "Google",
+            "score": 58.0,
+            "ci": null,
+            "price": 20.0,
+            "price_unit": "$/1M",
+            "released": "2026-10-28",
+            "rank": 2,
+            "delta": 0,
+            "is_new": false
+          },
+          {
+            "name": "GPT-6 Astra (Max)",
+            "creator": "OpenAI",
+            "score": 57.0,
+            "ci": null,
+            "price": 50.0,
+            "price_unit": "$/1M",
+            "released": "2026-09-03",
+            "rank": 3,
+            "delta": 0,
+            "is_new": false
+          },
+          {
+            "name": "Claude Fable 5.2 (Medium, Default Fallback)",
+            "creator": "Anthropic",
+            "score": 56.0,
+            "ci": null,
+            "price": 40.0,
+            "price_unit": "$/1M",
+            "released": "2026-11-09",
+            "rank": 4,
+            "delta": 0,
+            "is_new": false
+          },
+          {
+            "name": "GPT-6.2 Sol (Xhigh)",
+            "creator": "OpenAI",
+            "score": 56.0,
+            "ci": null,
+            "price": 10.0,
+            "price_unit": "$/1M",
+            "released": "2026-11-17",
+            "rank": 5,
+            "delta": 0,
+            "is_new": false
+          },
+          {
+            "name": "GPT-6 Astra (Xhigh)",
+            "creator": "OpenAI",
+            "score": 55.0,
+            "ci": null,
+            "price": 50.0,
+            "price_unit": "$/1M",
+            "released": "2026-09-03",
+            "rank": 6,
+            "delta": 0,
+            "is_new": false
+          },
+          {
+            "name": "Gemini 4 Neon (Medium)",
+            "creator": "Google",
+            "score": 55.0,
+            "ci": null,
+            "price": 15.0,
+            "price_unit": "$/1M",
+            "released": "2026-11-18",
+            "rank": 7,
+            "delta": 0,
+            "is_new": false
+          },
+          {
+            "name": "GPT-6.1 Sol (Xhigh)",
+            "creator": "OpenAI",
+            "score": 52.0,
+            "ci": null,
+            "price": 10.0,
+            "price_unit": "$/1M",
+            "released": "2026-09-29",
+            "rank": 8,
+            "delta": 0,
+            "is_new": false
+          },
+          {
+            "name": "GPT-6.1 Sol (High)",
+            "creator": "OpenAI",
+            "score": 50.0,
+            "ci": null,
+            "price": 10.0,
+            "price_unit": "$/1M",
+            "released": "2026-09-29",
+            "rank": 9,
+            "delta": 0,
+            "is_new": false
+          },
+          {
+            "name": "Claude Fable 5.1 (Max, Default Fallback)",
+            "creator": "Anthropic",
+            "score": 49.0,
+            "ci": null,
+            "price": 50.0,
+            "price_unit": "$/1M",
+            "released": "2026-09-01",
+            "rank": 10,
+            "delta": 0,
+            "is_new": false
+          }
+        ],
+        "note": ""
+      }
+    ],
+    "tier": "free",
+    "error": ""
+  }
+}
