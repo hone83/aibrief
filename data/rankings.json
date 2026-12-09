@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "ranks": {
     "text-to-video": {
       "HeyGen Video 1": 1,
@@ -23,12 +23,12 @@
     },
     "text-to-image": {
       "GPT Image 2.6 Sunburst (max)": 1,
-      "GPT Image 2.5 Sunburst (max)": 2,
-      "GPT Image 2.6 Flare (max)": 3,
-      "MAI-Image-2.7": 4,
-      "GPT Image 2.5 Flare (max)": 5,
-      "GPT Image 2 (high)": 6,
-      "FLUX 3.1 Image (Quality)": 7,
+      "GPT Image 2.6 Flare (max)": 2,
+      "GPT Image 2.5 Sunburst (max)": 3,
+      "Nano Banana 3": 4,
+      "MAI-Image-2.7": 5,
+      "GPT Image 2.5 Flare (max)": 6,
+      "GPT Image 2 (high)": 7,
       "FLUX 3.1 Image (Fast)": 8
     },
     "image-editing": {
@@ -36,10 +36,10 @@
       "GPT Image 2.6 Sunburst (max)": 2,
       "GPT Image 2.6 Flare (max)": 3,
       "GPT Image 2.5 Sunburst (max)": 4,
-      "GPT Image 2.5 Flare (max)": 5,
-      "Kling Image 4.0": 6,
-      "MAI-Image-2.7-Flash": 7,
-      "FLUX 3.1 Image (Quality)": 8
+      "Nano Banana 3": 5,
+      "GPT Image 2.5 Flare (max)": 6,
+      "Kling Image 4.0": 7,
+      "MAI-Image-2.7-Flash": 8
     },
     "language": {
       "Claude Opus 5.5 (Max, Default Fallback)": 1,
