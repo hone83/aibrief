@@ -12333,5 +12333,56 @@
    "기존 데이터 센터 대상 소프트웨어 개발",
    "신규 발전소 증설 없는 인프라 효율화"
   ]
+ },
+ "6dbcf2a45e6b": {
+  "engine": "gemini",
+  "ts": "2026-12-17T02:35:17.747189+00:00",
+  "title_ko": "MiniMax H3 Image용 ComfyUI 변환 경량화 모델 공개",
+  "summary_ko": "MiniMax H3 Image의 공식 릴리스를 기반으로 ComfyUI에서 사용 가능한 가지치기 확산 모델 버전들이 공개됐다. W3A8 및 W5A8 실행에는 최신 버전의 ComfyUI와 Comfy-Kitchen이 요구되며, W3A8은 정밀도 손실이 커 테스트용으로만 권장된다.",
+  "bullets": [
+   "공식 릴리스 기반 ComfyUI 변환 모델",
+   "W3A8 버전은 평균 14.92% 정밀도 손실",
+   "공식 권장 옵션은 euler/simple 6단계"
+  ]
+ },
+ "d7a92bbc2cee": {
+  "engine": "gemini",
+  "ts": "2026-12-17T02:35:17.747189+00:00",
+  "title_ko": "오픈소스 워크플로우 도구 ComfyUI v0.49.2 릴리스",
+  "summary_ko": "오픈소스 생성형 AI 워크플로우 도구인 ComfyUI의 v0.49.2 업데이트가 배포됐다.",
+  "bullets": [
+   "ComfyUI v0.49.2 신규 릴리스"
+  ]
+ },
+ "e450874d7d07": {
+  "engine": "gemini",
+  "ts": "2026-12-17T02:35:17.747189+00:00",
+  "title_ko": "상업용 무료 PBR 재질 생성 노드 Comfy Tatami 출시",
+  "summary_ko": "Comfy Tatami는 텍스트 프롬프트를 타일링 가능한 PBR 재질로 변환해 주는 오픈 웨이트 기반 노드다. 심리스 타일링 노드를 포함하며 상용 제품 탑재가 가능하다.",
+  "bullets": [
+   "텍스트 기반 심리스 PBR 재질 생성 지원",
+   "상업적 이용이 가능한 오픈 웨이트 제공"
+  ]
+ },
+ "c8e5bc1811e8": {
+  "engine": "gemini",
+  "ts": "2026-12-17T02:35:17.747189+00:00",
+  "title_ko": "Devin 개발사 Cognition, 사이버보안 기업 Zellic 인수",
+  "summary_ko": "AI 코딩 에이전트 Devin의 개발사인 Cognition이 사이버보안 역량 강화를 위해 Zellic을 인수했다. 이번 인수는 두 달 만에 이뤄진 두 번째 사이버보안 관련 인수다.",
+  "bullets": [
+   "AI 코딩 에이전트 Devin 개발사의 신규 인수",
+   "두 달 만에 두 번째 사이버보안 인수 진행"
+  ]
+ },
+ "6667f978ff10": {
+  "engine": "gemini",
+  "ts": "2026-12-17T02:35:17.747189+00:00",
+  "title_ko": "4개 주, AI 기업에 위험성 이유로 개발 중단 소송",
+  "summary_ko": "미국 4개 주가 공공 안전에 위협이 된다는 이유로 OpenAI, Anthropic, Google, Meta, SpaceX 등 대형 AI 기업을 상대로 소송을 제기했다. 이들 주에서는 점점 더 강력해지는 AI 모델 개발을 중단시킬 것을 요구하고 있다. AI 기술의 급격한 발전에 따른 우려가 커지는 가운데 나온 조치다.",
+  "bullets": [
+   "OpenAI 등 AI 대기업 대상 소송",
+   "공공 안전 위협 이유로 개발 중단 요구",
+   "4개 주 참여해 강력한 AI 모델 견제"
+  ]
  }
 }
