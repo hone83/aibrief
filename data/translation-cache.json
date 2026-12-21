@@ -12501,5 +12501,16 @@
    "Comfy Cloud 동시 실행 지원",
    "요금제별 최대 25개 동시 처리"
   ]
+ },
+ "17bb2f83da8b": {
+  "engine": "gemini",
+  "ts": "2026-12-21T01:21:04.629767+00:00",
+  "title_ko": "HappyWan, 프롬프트 1개로 45초 광고 영상 생성",
+  "summary_ko": "HappyWan을 활용해 프롬프트 한 번으로 최대 45초 길이의 AI 영상을 제작할 수 있습니다. 이미지를 영상으로 변환하는 Image2Video와 기존 영상을 참조하는 Video2Video 워크플로우가 함께 제공됩니다. 해당 워크플로우는 Floyo 플랫폼을 통해 이용할 수 있습니다.",
+  "bullets": [
+   "HappyWan 기반 최대 45초 길이 AI 영상 생성",
+   "Image2Video 및 Video2Video 워크플로우 공개",
+   "Floyo 플랫폼에서 사용 가능한 파이프라인 제공"
+  ]
  }
 }
