@@ -1,25 +1,25 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "ranks": {
     "text-to-video": {
       "Muse Video 2 (720p)": 1,
       "PixVerse V7": 2,
       "HappyWan": 3,
       "Utopai X": 4,
-      "MAGI-2": 5,
-      "HeyGen Video 1": 6,
+      "HeyGen Video 1": 5,
+      "MAGI-2": 6,
       "Wan 3.0": 7,
       "FLUX 3 Max": 8
     },
     "image-to-video": {
-      "Muse Video 2 (720p)": 1,
-      "HappyWan": 2,
+      "HappyWan": 1,
+      "Muse Video 2 (720p)": 2,
       "PixVerse V7": 3,
       "MAGI-2": 4,
       "Bach 1.0 Pro": 5,
       "Utopai X": 6,
-      "HiDream-O1-Video-1.1": 7,
-      "Kling 4.0": 8
+      "Kling 4.0": 7,
+      "HiDream-O1-Video-1.1": 8
     },
     "text-to-image": {
       "GPT Image 2.6 Sunburst (max)": 1,
@@ -34,8 +34,8 @@
     "image-editing": {
       "MAI-Image-2.7": 1,
       "GPT Image 2.6 Sunburst (max)": 2,
-      "GPT Image 2.5 Sunburst (max)": 3,
-      "GPT Image 2.6 Flare (max)": 4,
+      "GPT Image 2.6 Flare (max)": 3,
+      "GPT Image 2.5 Sunburst (max)": 4,
       "GPT Image 2.5 Flare (max)": 5,
       "Nano Banana 3": 6,
       "Kling Image 4.0": 7,
@@ -43,15 +43,15 @@
     },
     "language": {
       "GPT-6.3 Astra (Max)": 1,
-      "GPT-6.3 Astra (Xhigh)": 2,
-      "Claude Opus 5.5 (Max, Default Fallback)": 3,
-      "Claude Fable 5.2 (Medium, Default Fallback)": 4,
-      "Gemini 4 Carbon (Medium)": 5,
-      "GPT-6.2 Sol (Xhigh)": 6,
-      "Gemini 4 Neon (Medium)": 7,
-      "Gemini Helium (High)": 8,
-      "MiniMax-M4 (Max)": 9,
-      "Gemini 4 Neon (Low)": 10
+      "Claude Opus 5.6 (Medium, Default Fallback)": 2,
+      "GPT-6.3 Astra (Xhigh)": 3,
+      "Claude Sonnet 5.6 (Max, Default Fallback)": 4,
+      "Claude Opus 5.5 (Max, Default Fallback)": 5,
+      "Claude Fable 5.2 (Medium, Default Fallback)": 6,
+      "Gemini 4 Carbon (Medium)": 7,
+      "GPT-6.2 Sol (Xhigh)": 8,
+      "Gemini 4 Neon (Medium)": 9,
+      "Gemini Helium (High)": 10
     }
   }
 }
